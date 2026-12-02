@@ -20,7 +20,7 @@ const config = {
   },
 
   // Tipografías de revista: Labrada (cuerpo), Langar
-  // (titulares) y JetBrains Mono (código). Se cargan desde Google
+  // (titulares) y Xanh Mono (código). Se cargan desde Google
   // Fonts con preconnect para reducir el tiempo de carga.
   headTags: [
     {
@@ -41,7 +41,7 @@ const config = {
   ],
   stylesheets: [
     {
-      href: 'https://fonts.googleapis.com/css2?family=Labrada:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500;1,600&family=Langar&family=JetBrains+Mono:ital,wght@0,400;0,500;0,700;1,400&display=swap',
+      href: 'https://fonts.googleapis.com/css2?family=Labrada:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500;1,600&family=Langar&family=Xanh+Mono:ital@0;1&display=swap',
       rel: 'stylesheet',
       type: 'text/css',
     },
